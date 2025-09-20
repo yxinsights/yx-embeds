@@ -6,34 +6,27 @@
   <meta name="color-scheme" content="dark light" />
   <title>@yxinsights — Latest Posts</title>
 
-  <!-- Load Lora font -->
+  <!-- Lora font -->
   <link href="https://fonts.googleapis.com/css2?family=Lora&display=swap" rel="stylesheet" />
 
   <style>
     :root { color-scheme: dark; }
     body {
       margin: 0;
-      padding-left: 10px;            /* 10px left padding */
-      background: transparent;
-      font-family: 'Lora', serif;    /* Lora font */
-      font-size: 20px;               /* font size 20px */
+      background: #0f0f10;
       color: #dedefd;
+      font-family: 'Lora', serif;   /* your font */
+      font-size: 20px;              /* your size */
+      padding-left: 10px;           /* your left padding */
     }
     .header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
+      display:flex; justify-content:space-between; align-items:center;
       margin: 8px 12px 8px 0;
     }
-    .header a {
-      color: #8ab4f8;
-      text-decoration: none;
-      font-family: 'Lora', serif;
-      font-size: 20px;
-    }
+    .header a { color:#8ab4f8; text-decoration:none; }
     iframe {
       width: 100%;
-      height: 600px;
+      height: 640px;                /* adjust height as you like */
       border: 0;
       overflow: hidden;
     }
@@ -45,10 +38,10 @@
     <a href="https://x.com/yxinsights" target="_blank" rel="noopener">Follow</a>
   </div>
 
-  <!-- Timeline embed -->
+  <!-- JS-free timeline pulled from X/Twitter's CDN syndication service -->
   <iframe
     title="yxinsights timeline"
-    src="https://syndication.twitter.com/widgets/timeline.html?screen_name=yxinsights&theme=dark&chrome=noheader%20nofooter%20noborders%20transparent"
+    src="https://cdn.syndication.twimg.com/widgets/timelines/profile?screen_name=yxinsights&theme=dark&lang=en&dnt=true"
     loading="lazy">
   </iframe>
 </body>
